@@ -1,0 +1,24 @@
+[project]
+name = "dummy"
+description = "hai"
+version = "2020.0.0"
+license = "MIT"
+
+[project.entry-points."expandmp.v1"]
+dummy = "dummy:dummy"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.expandmp]
+api_version = 1
+expandmp_version = ">=1"
+
+# Histogram plugin
+
+[tool.expandmp.entry_point.dummy]
+name = "dummy"
+description = "dummy"
+input = {}
+output = []
