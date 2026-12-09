@@ -12,4 +12,4 @@
 
 
 def dummy(input: dict) -> None:
-    print("Hello")
+    print("Hello 2")
