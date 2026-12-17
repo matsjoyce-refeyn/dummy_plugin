@@ -2,7 +2,7 @@
 name = "dummy"
 description = "hai"
 version = "2020.0.0"
-license = "MIT"
+license = "GPLv3"
 
 [project.entry-points."expandmp.v1"]
 dummy = "dummy:dummy"
